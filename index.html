@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern To-Do List</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body
+class="min-h-screen flex items-center justify-center p-5 bg-cover bg-center"
+style="background-image: url('./image/bg.png');"
+>
+    <!-- Main Container -->
+    <div class="w-full max-w-3xl bg-purple-300 backdrop-blur-md shadow-2xl rounded-3xl p-8">
+
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-slate-800 text-purple-600">
+                📋 My To-Do List
+            </h1>
+            <p class="text-gray-800 mt-2 text-slate-500">
+                Manage your tasks and deadlines easily
+            </p>
+        </div>
+
+        <!-- Input Section -->
+        <div class="grid md:grid-cols-3 gap-4 mb-8">
+
+            <!-- Task Input -->
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                class="border-2 border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-blue-500"
+            />
+
+            <!-- Due Date Input -->
+            <input
+                type="date"
+                id="dateInput"
+                class="border-2 border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-blue-500 bg-white border-slate-200"
+            />
+
+            <!-- Add Button -->
+            <button
+                id="addBtn"
+                class="bg-purple-600 text-white rounded-xl py-3 font-semibold hover:bg-purple-700 transition duration-300"
+            >
+                + Add Task
+            </button>
+
+        </div>
+
+        <!-- Task Counter -->
+        <div class="mb-5">
+            <h2 class="text-lg font-semibold text-slate-700">
+                Tasks List
+            </h2>
+        </div>
+
+        <!-- Tasks Container -->
+        <div id="taskContainer" class="space-y-4">
+
+            <!-- Dynamic Tasks Will Appear Here -->
+
+        </div>
+
+    </div>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
